@@ -151,5 +151,5 @@ For more details, see the official OpenShift documentation and the Red Hat Devel
 ## Monitoring Endpoints
 - Spring Boot exposes metrics at `/actuator/prometheus` (ensure `spring-boot-starter-actuator` and `micrometer-registry-prometheus` are included in `pom.xml`).
 
-## License
+
 rma010101
